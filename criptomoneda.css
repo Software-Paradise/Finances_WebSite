@@ -7,7 +7,8 @@ body{
 	font-family: 'Merriweather', serif;
 background: #bdc3c7;  /* fallback for old browsers */
 background: -webkit-linear-gradient(to left, #2c3e50, #bdc3c7);  /* Chrome 10-25, Safari 5.1-6 */
-background: linear-gradient(to left, #2c3e50, #bdc3c7); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+background: linear-gradient(to left, #2c3e50, #bdc3c7); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ 
+}*/
 }
 .container{
 	width: 100%;	
@@ -118,6 +119,7 @@ header{
 .section .articulo1{
 	width: 40%;
 	margin: 0 auto;
+	margin-bottom: 40px;
 }
 .section .articulo1 .title{
 	color: #fff;
@@ -191,10 +193,146 @@ header{
 }
 
 /*----------------------------Media Query------------------------------*/
-
+@media screen and (min-width: 2560px){
+	header .logo{
+		width: 150px;
+	}
+	.inner-header .nav-links a{
+		font-size: 40px;
+	}
+	header .titulo{
+		font-size: 65px;
+	}
+	.main .h1{
+		font-size: 50px;
+	}
+	.main .container .title{
+		font-size: 44px;
+	}
+	.main .container .text{
+		font-size: 34px;
+	}
+	.section .articulo1{
+		margin-bottom: 40px;
+	}
+	.section .articulo1 .title{
+		font-size: 42px;
+	}
+	.section .articulo1 .text{
+		font-size: 26px;
+	}
+	.section .articulo1 .fa-facebook-f{
+		font-size: 60px;
+		padding: 10px 20px;
+	}
+	.section .articulo1 .fa-instagram{
+		font-size: 60px;
+		padding: 10px 17px;
+		
+	}
+	.section .articulo2 .title{
+		color: #fff;
+		margin-bottom: 40px;
+		font-size: 42px;
+	}
+	.section .articulo2 .text{
+		color: #fff;
+		margin-bottom: 20px;
+		border-bottom: 1px solid rgba(255,255,255,.5);
+		font-size: 26px;
+	}
+	.section .articulo2 i{
+		color: #fff;
+		font-size: 60px;
+		margin: 10px 0; 
+	} 
+	.footer .footer__Copy{
+		font-size: 36px;
+	}
+}
+@media screen and (max-width: 1440px){
+	header .logo{
+		width: 100px;
+	}
+	.inner-header .nav-links a{
+		font-size: 30px;
+	}
+	header .titulo{
+		font-size: 45px;
+	}
+	.main .h1{
+		font-size: 32px;
+	}
+	.main .container .title{
+		font-size: 32px;
+	}
+	.main .container .text{
+		font-size: 20px;
+	}
+	.section .articulo1{
+		margin-bottom: 40px;
+	}
+	.section .articulo1 .title{
+		font-size: 32px;
+	}
+	.section .articulo1 .text{
+		font-size: 20px;
+	}
+	.section .articulo1 .fa-facebook-f{
+		font-size: 30px;
+		padding: 10px 15px;
+	}
+	.section .articulo1 .fa-instagram{
+		font-size: 30px;
+		padding: 10px 12px;
+		
+	}
+	.section .articulo2 .title{
+		color: #fff;
+		margin-bottom: 40px;
+		font-size: 42px;
+	}
+	.section .articulo2 .text{
+		color: #fff;
+		margin-bottom: 20px;
+		border-bottom: 1px solid rgba(255,255,255,.5);
+		font-size: 20px;
+	}
+	.section .articulo2 i{
+		color: #fff;
+		font-size: 30px;
+		margin: 10px 0; 
+	} 
+	.footer .footer__Copy{
+		font-size: 24px;
+	}
+}
 @media screen and (max-width: 1227px){
 	.section .articulo1 .text{
 		font-size: 14px;
+	}
+}
+@media screen and (max-width: 1024px){
+	header .logo{
+		width: 80px;
+	}
+	.inner-header .nav-links a{
+		font-size: 24px;
+	}
+	header .titulo{
+		font-size: 35px;
+	}
+	.main .h1{
+		font-size: 26px;
+	}
+	.main .container .title{
+		font-size: 26px;
+	}
+	.section .articulo1 {
+		margin-bottom: 30px;
+	}
+	.footer .footer__Copy{
+		font-size: 18px;
 	}
 }
 @media screen and (max-width: 1000px){
@@ -248,9 +386,42 @@ header{
 	
 }
 @media screen and (max-width: 768px){
+	}
+	.section .articulo1 .title{
+		font-size: 26px;
+	}
+	.section .articulo1 .text{
+		font-size: 14px;
+	}
+	.section .articulo1 .fa-facebook-f{
+		font-size: 20px;
+		padding: 10px 13px;
+	}
+	.section .articulo1 .fa-instagram{
+		font-size: 20px;
+		padding: 10px 10px;
+		
+	}
+	.section .articulo2 .title{
+		color: #fff;
+		margin-bottom: 40px;
+		font-size: 26px;
+	}
+	.section .articulo2 .text{
+		color: #fff;
+		margin-bottom: 20px;
+		border-bottom: 1px solid rgba(255,255,255,.5);
+		font-size: 14px;
+	}
+	.section .articulo2 i{
+		color: #fff;
+		font-size: 20px;
+		margin: 10px 0; 
+	} 
 	.section .articulo1, .articulo2{
 		width: 80%;
 	}
+
 	.acerca__de .logo__producto{
 		width: 60%;
 		margin:0 auto;
@@ -259,6 +430,9 @@ header{
 		width: 80%;
 	}
 	.main .container .text{
+		font-size: 16px;
+	}
+	.footer .footer__Copy{
 		font-size: 16px;
 	}
 }
@@ -284,6 +458,10 @@ header{
 	}
 }
 @media screen and (max-width: 425px){
+	header .logo{
+		width: 60px;
+		margin-top: 20px;
+	}
 	.section .articulo2 {
 		font-size: 14px; 
 	}
@@ -292,10 +470,9 @@ header{
 	.sobre__nosotros .Aly-Finances .text{
 		font-size: 12px;
 	}
-}
-@media screen and (max-width: 320px){
 	.footer .footer__Copy{
 		font-size: 11px;
 	}
 }
+
 
