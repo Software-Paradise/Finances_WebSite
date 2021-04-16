@@ -3,8 +3,15 @@
 	padding: 0px;
 	box-sizing: border-box;
 }
+html{
+	scroll-behavior: smooth;
+}
 body{
 	font-family: 'Merriweather', serif;
+	background: #000000;  /* fallback for old browsers */
+	background: -webkit-linear-gradient(to right, #434343, #000000);  /* Chrome 10-25, Safari 5.1-6 */
+	background: linear-gradient(to right, #434343, #000000); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
 }
 .container{
 	width: 100%;	
@@ -17,32 +24,27 @@ body{
 
 
 header{
-	background-image: url(assets/criptomoneda2.jpg);
-	background-attachment: fixed;
-	background-position: center;
-	background-size: cover;
-	height: 700px;
+	height: 100vh;
 	position: relative;
 	overflow: hidden;
-	padding: 0 20px;
 	color: #fff;
+	display: flex;
 }
 .inner-header{
 	max-width: 1200px;
 	margin: 0 auto;
 }
 .logo{
-	width: 80px;
+	width: 100px;
 	line-height: 100px;
 	border: none;
-	border: 1px solid #000;
 	float: left;
 	background: #fff;
 	border-radius: 50%;
-	margin-top: 10px;
+	margin:10px 20px 0 80px;
 }
 .nav-links{
-	float: right;
+	margin-top: 12px;
 }
 .nav-links ul{
 	display: flex;
@@ -53,14 +55,13 @@ header{
 }
 .nav-links ul li a{
 	margin: 0 15px;
-	color: #fff;
+	color: #FFAC41;	
 	text-decoration: none;
 	padding: 5px 10px;
-	font-size: 20px;
+	font-size: 21px;
 }
 .nav-links ul li a:hover{
-	border-bottom: 1px solid #fff;
-	transition: all .3s;	
+	border-bottom: 1px solid #FFAC41;
 }
 .mostrar-menu, .ocultar-menu{
 	font-size: 2rem;
@@ -81,153 +82,155 @@ header{
 }
 
 .titulo{	
-	margin-top: 280px;
+	font-size: 30px;
+	margin-top: 45px;
 	text-align: center;
+	color:#fff;
+
+}
+.Descripcion{
+	position: absolute;
+	top: 320px;
+	left: 900px;
+	display: flex;
+	flex-direction: column;
+	width: 450px;
+}
+.Descripcion .title{
+	font-size: 38px;
+	margin-bottom: 30px;
+	color:#fff;
+	text-transform: uppercase;
 }
 
-/*---------------------------Wave--------------------------*/
+.Descripcion .texto{
+	font-size: 16px;
+	text-align: justify;
+}
 
+/*-------------boton de ir hacia arriba------------*/
+	.boton-arriba{
+		position: fixed;
+		bottom: 20px;
+		right: 20px;
+		width: 70px;
+		border-radius: 50%; 
+		background: #FFAC41;
+		transition: .2s;
+		animation: popup 2s ease-in-out;
+	}
+	@keyframes popup{
+		0%{
+			width: 0px;
+		}
+		25%{
+			width: 25px;
+		}
+		50%{
+			width: 100px;
+		}
+		75%{
+			width: 75px;
+		}
+		100%;{
+			width: 70px;
+		}
+	}
 
-.wave{
+/*-------------------------slider------------------------------*/
+.slider{
 	position: absolute;
-	bottom: 0;
-	left: 0;
-	width: 100%;	
+	top: 220px;
+	width: 30%;
+	left: 80px;
 }
 /*-------------------------Acerca de-----------------------*/
-
-
-.Titulo{
+.acerca .Titulo{
 	text-align: center;
-	line-height: 80px;
-	color: #154360;
+	color: #fff;
+	border-bottom: 1px solid #fff;
+	padding: 10px 0;
+	font-size: 28px;
 }
 .acerca__de{
 	display: grid;
 	grid-template-columns: 1fr 1fr;
 	width: 100%;
+	height: 100vh;
 }
 .acerca__de .producto{
-	width: 50%;
-	margin: auto;
+	width: 40%;
+	margin: 220px auto;
 }
-.acerca__de .logo__producto{
-	width: 60%;
-	margin: auto;
+.acerca__de .logo__producto img{
+	display: flex;
+	width: 40%;
+	margin: 220px auto;
 }
 .acerca__de .producto .title{
 	margin: 40px 0;
-	color: #F39C12;
+	color: #FFAC41;
 	font-size: 30px;
 }
 .acerca__de .producto .text{
 	font-size: 18px;
+	color: #fff
 }
 /*------------------- Producto -------------------------*/
-
-
+.main{
+	height: 100vh;
+	border-bottom: 1px solid #fff;
+	height: 100vh;
+}
 .main .title{
 	text-align: center;
-	color: #154360;
+	border-bottom: 1px solid #fff;
+	color: #fff;
+	padding: 10px 0;
+	font-size: 28px;
 }
 .contenedor{
 	width: 100%;
 	display: grid;
-	grid-template-columns: 1fr 1fr 1fr;
-	margin: 40px 0; 
+	grid-template-columns: 1fr 1fr;
+	margin: 80px 0; 
 }
 .contenedor img{
-	width: 100%;
-	height: 320px;
-}
-.contenedor .card{
-	width: 80%;	
-	margin: 0 auto;
-	border-radius: 10px;
-	box-shadow: 3px 3px 10px;
+	width: 50%;
+	margin: auto;
+	margin-top: 100px;
 }
 
-.contenedor .card .card__img img{
-	width: 100%;
-	border-radius: 10px 10px 0 0;
-	background: #000;
+.contenedor .info{
+	margin-top: 150px;	
+	width: 70%;
 }
-.contenedor .card .card__info .card__title{
-	font-size: 22px;
+.contenedor .info .info__title{
+	font-size: 26px;
+	color:  #FFAC41;
 	margin: 20px;
-	border-bottom: 1px solid #F39C12;
+	border-bottom: 1px solid #FFAC41;
 	padding-bottom: 10px;
 }
-.contenedor .card .card__info .card__text{
+.contenedor .info .info__text{
 	margin: 20px;
-}
-.contenedor .card__btn-info {
-	text-decoration: none;
-	display: block;
-	margin: 20px 0 10px 20px;
-	padding: 10px;
-	background: #3b5998;
 	color: #fff;
-	width: 30%;
-	text-align: center;
-	border-radius: 5px;
+	font-size: 18px;
 }
-/*-----------------------------card2------------------------------------*/
 
-
-.contenedor .card .card2__img img{
-	width: 100%;
-	border-radius: 10px 10px 0 0 ;
-}
-/*-------------------------------card3--------------------------------*/
-
-
-.contenedor .card .card3__img img{
-	width: 100%;
-	border-radius: 10px 10px 0 0 ;
-}
 /*--------------------------Sobre--------------------------------*/
 
 
 .sobre{
 	width: 100%;
-	background: #F39C12;
-	height: 60px;
+	border-bottom: 1px solid #fff;
+
 }
 .sobre .text{
 	color: #fff;
-	line-height: 60px;
 	text-align: center;
+	font-size: 28px;
 }
-/*-------------------------Redes-Bar----------------------------*/
-
-.redes-bar{
-	display: flex;
-	flex-direction: column;
-	top: 920px;
-	position: fixed;
-	z-index: 2000;
-	position: absolute;
-}
-.redes-bar a{
-	color:#fff;
-	display: inline-block;
-	text-decoration: none;
-	font-size: 25px;
-	padding: 8px;
-}
-.redes-bar a:hover{
-	background: #000;	
-}
-.facebook{
-	background: #3b5998;
-	border-radius: 0 7px 0 0;
-}
-.instagram{
-	background: #666666;
-	border-radius: 0 0 7px 0;
-}
-
 /*--------------------------Sobre-Nosotros-----------------------*/
 
 
@@ -235,66 +238,138 @@ header{
 	display: grid;
 	grid-template-columns: 1fr 1fr;
 	width: 100%;
+	height: 100vh;
+}
+.sobre__nosotros .History__title{
+	color:#FFAC41;
+	text-align: center;
+	margin: 40px 0;
+	font-size: 34px;
 }
 .sobre__nosotros .Aly-Finances{
-	width: 50%;
-	margin: 100px auto;
-	border-top: 1px solid #F39C12;
+	width: 60%;
+	margin: 180px auto;
+	border-top: 1px solid #FFAC41;
 }
 .sobre__nosotros .Aly-Finances .title{
 	margin: 40px 0;
-	color: #F39C12;
+	color: #FFAC41;
 	font-size: 30px;
 }
 .sobre__nosotros .Aly-Finances .text{
 	margin-bottom: 50px;
 	padding-bottom: 50px;
-	border-bottom: 1px solid #F39C12;
-	font-size:18px; 
+	color: #fff;
+	border-bottom: 1px solid #FFAC41;
+	font-size:16px; 
 }
 .sobre__nosotros .Logo-Aly{
 	width: 50%;	
 	margin: auto;
 }
 .sobre__nosotros .Logo-Aly img{
+	width: 60%;
+	margin: 140px auto;
+	border-radius: 50%;
+}
+/*----formulario----*/
+.formulario{
 	width: 100%;
-	margin-top: 40px;
+	margin: 20px 0; 
+	height: 100vh;
+}
+.formulario .form__Contacto{
+	margin-left: 100px;
+	background: #fff;
+	border: 1px solid #393E46;
+	width: 100%;
+	max-width: 500px;
+	text-align: center;
+	box-shadow: 5px 5px 1px rgba(255,255,255,.5);
+	border-radius: 10px;
+}
+.formulario .form__logo{
+	width: 100%;
+	max-width: 250px;
+	margin: 10px 0px;
+}
+.formulario .form__title{
+	margin: 15px 0;
+	/*color: #fff;*/
+}
+.formulario .form__label{
+	width: 35%;
+	float:left;
+	margin: 15px 0px;
+	/*color: #fff;*/
+}
+.formulario .form__input{
+	border: none;
+	border: 2px solid #cdcd;
+	padding: 14px;
+	width: 80%;
+	border-radius: 4px;
+	outline: none;
+}
+.formulario .form__input::placeholder{
+	font-size: 16px;
+}
+
+.formulario .form__input:focus{
+	border: 2px solid #3b5998;
+	box-shadow: 2px 2px 8px rgba(0,0,0,.4);
+}
+.formulario .form__btn{
+	border: none;
+	width: 80%;
+	padding: 12px 20px;
+	background: #FFAC41;
+	color: #fff;
+	margin:30px;
+	border-radius: 4px;
+	cursor: pointer;
+	outline: none;
+	font-size: 18px;
+	font-weight: 700
+}
+.formulario .form__btn:hover{
+	background: #B9770E;
 }
 /*--------------------------Barra lateral-----------------*/
 
-.section{
+.barra-lateral{
 	width: 100%;
 	display: grid;
 	grid-template-columns: 1fr 1fr;
-	background: #616A6B;
-	/*height: 450px;*/
+	background: #393E46;
 }
-.section .articulo1{
+.barra-lateral .articulo1{
 	width: 40%;
 	margin: 0 auto;
 	margin-bottom: 40px;
 }
-.section .articulo1 .title{
+.barra-lateral .articulo1 .title{
 	color: #fff;
 	margin: 40px 0;
 }
-.section .articulo1 .text{
+.barra-lateral .articulo1 .text{
 	color: #fff;
-	margin-bottom: 30px;
+	margin-bottom: 60px;
+	text-align: justify;
 }
-.section .articulo1 a {
+.barra-lateral .articulo1 a {
 	text-decoration: none;
 	color: #fff;
-	padding: 0 20px;
+	padding: 0 5px;
 }
-.section .articulo1 .fa-facebook-f{
+.barra-lateral .articulo1 .fa-facebook-f{
 	background: #fff;
 	color: #000;
 	font-size: 30px;
 	padding: 10px 15px;
 	border-radius: 50%;
 }
-.section .articulo1 .fa-instagram{
+.barra-lateral .articulo1 .fa-instagram{
 	background: #fff;
 	color: #000;
 	font-size: 30px;
@@ -302,32 +377,69 @@ header{
 	border-radius: 50%;
 	
 }
-.section .articulo1 .fa-facebook-f:hover{
+.barra-lateral .articulo1 .fa-whatsapp{
+	background: #fff;
+	color: #000;
+	font-size: 30px;
+	padding: 10px 12px;
+	border-radius: 50%;
+}
+.barra-lateral .articulo1 .fa-twitter{
+	background: #fff;
+	color: #000;
+	font-size: 30px;
+	padding: 10px;
+	border-radius: 50%;
+}
+.barra-lateral .articulo1 .fa-telegram-plane{
+	background: #fff;
+	color: #000;
+	font-size: 30px;
+	padding: 10px;
+	border-radius: 50%;
+}
+.barra-lateral .articulo1 .fa-facebook-f:hover{
 	background: #3b5998;
 	color: #fff;	
 }
-.section .articulo1 .fa-instagram:hover{
+.barra-lateral .articulo1 .fa-instagram:hover{
 	background: #666666;
 	color: #fff;
 }
-.section .articulo2{
-	width: 40%;
+.barra-lateral .articulo1 .fa-whatsapp:hover{
+	background: #58D68D;
+	color: #fff;	
+}	
+.barra-lateral .articulo1 .fa-twitter:hover{
+	background: #3498DB;
+	color: #fff;	
+}
+.barra-lateral .articulo1 .fa-telegram-plane:hover{
+	background: #3498DB;
+	color: #fff;	
+}
+.barra-lateral .articulo2{
+	width: 50%;
 	margin: 0 auto;
 	margin-top: 40px;
 }
-.section .articulo2 .title{
-	color: #fff;
-	margin-bottom: 40px;
-}
-.section .articulo2 .text{
+.barra-lateral .articulo2 .title{
 	color: #fff;
 	margin-bottom: 20px;
-	border-bottom: 1px solid rgba(255,255,255,.5);
 }
-.section .articulo2 i{
+.barra-lateral .articulo2 .text{
+	color: #fff;
+	margin-bottom: 20px;
+}
+.barra-lateral .articulo2 .alysystem{
+	text-decoration: none;
+	color: #fff;
+
+}
+.barra-lateral .articulo2 i{
 	color: #fff;
 	font-size: 26px;
-	margin: 10px 0; 
+	margin-right: 10px
 }
 
 
@@ -337,12 +449,21 @@ header{
 	width: 100%;
 	padding: 20px;
 	background: #000;
-	height: 80px;
 }
 .footer .footer__Copy{
 	color: #fff;
+	font-size: 20px;
 	text-align: center;
-	line-height: 40px;
+}
+.container-contact{
+ display: flex;
+ flex-direction: column;
+ margin-top: 45px;
+}
+
+.container-contact a{
+	display: flex;
+	align-items: center;
 }
 /*----------------------------Media Query------------------------------*/
 @media screen and (min-width: 2560px){
@@ -361,8 +482,8 @@ header{
 		padding: 0px 30px;
 	}
 	header .titulo{
-		font-size: 75px;
-		margin-top: 350px;
+		font-size: 130px;
+		margin-top: 300px;
 	}
 	.redes-bar{
 		margin-top: 250px;
