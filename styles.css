@@ -1,6 +1,8 @@
-*{
+*,*:after, *:before{
 	margin: 0px;
 	padding: 0px;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
 	box-sizing: border-box;
 }
 html{
@@ -13,10 +15,43 @@ body{
 	background: linear-gradient(to right, #434343, #000000); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
 
 }
+
+/*-----------------loader-----------------*/
 .container{
 	width: 100%;	
 	margin: 0 auto;
 	overflow: hidden;
+}
+#contenedor_carga{
+	background: #222831;
+	height: 100%;
+	width: 100%;
+	position: fixed;
+	-webkit-transition: all 1s ease;
+	-o-transition: all 1s ease;
+	transition: all 1s ease;
+	z-index: 10000;
+}
+#carga{
+	border:15px solid #393E46;
+	border-top-color: #FFAC41;
+	border-top-style: groove;
+	height: 100px;
+	width: 100px;
+	border-radius: 100%;
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	margin: auto;
+	-webkit-animation: girar 1.5s linear infinite;
+	-o-animation: girar 1.5s linear infinite;
+	animation: girar 1.5s linear infinite;  
+}
+@keyframes girar{
+	from{transform: rotate(0deg);}
+	to{transform: rotate(360deg);}
 }
 
 /*---------------Header Menu-----------------------------*/
@@ -168,9 +203,11 @@ header{
 	margin: 220px auto;
 }
 .acerca__de .producto .title{
-	margin: 40px 0;
+	margin: 20px 0;
 	color: #FFAC41;
 	font-size: 30px;
+	border-bottom: 1px solid #FFAC41;
+	padding-bottom: 10px;
 }
 .acerca__de .producto .text{
 	font-size: 18px;
@@ -245,22 +282,18 @@ header{
 	text-align: center;
 	margin: 40px 0;
 	font-size: 34px;
+	border-bottom: 1px solid #FFAC41;
+	padding-bottom: 10px;
 }
 .sobre__nosotros .Aly-Finances{
 	width: 60%;
 	margin: 180px auto;
-	border-top: 1px solid #FFAC41;
 }
-.sobre__nosotros .Aly-Finances .title{
-	margin: 40px 0;
-	color: #FFAC41;
-	font-size: 30px;
-}
+
 .sobre__nosotros .Aly-Finances .text{
 	margin-bottom: 50px;
 	padding-bottom: 50px;
 	color: #fff;
-	border-bottom: 1px solid #FFAC41;
 	font-size:16px; 
 }
 .sobre__nosotros .Logo-Aly{
@@ -275,17 +308,17 @@ header{
 /*----formulario----*/
 .formulario{
 	width: 100%;
-	margin: 20px 0; 
+	margin: 80px auto; 
 	height: 100vh;
 }
 .formulario .form__Contacto{
 	margin-left: 100px;
-	background: #fff;
+	background: #393E46;
 	border: 1px solid #393E46;
 	width: 100%;
 	max-width: 500px;
 	text-align: center;
-	box-shadow: 5px 5px 1px rgba(255,255,255,.5);
+	box-shadow: 5px 5px 5px rgba(255,255,255,.5);
 	border-radius: 10px;
 }
 .formulario .form__logo{
@@ -295,41 +328,43 @@ header{
 }
 .formulario .form__title{
 	margin: 15px 0;
-	/*color: #fff;*/
+	color: #ccc;
 }
 .formulario .form__label{
 	width: 35%;
 	float:left;
 	margin: 15px 0px;
-	/*color: #fff;*/
+	color: #fff;
 }
 .formulario .form__input{
 	border: none;
-	border: 2px solid #cdcd;
-	padding: 14px;
+	border: 1px solid #222831;
+	background: #000;
+	padding: 12px;
 	width: 80%;
-	border-radius: 4px;
+	border-radius: 6px;
 	outline: none;
 }
 .formulario .form__input::placeholder{
 	font-size: 16px;
+	color: #ccc;
 }
 
 .formulario .form__input:focus{
-	border: 2px solid #3b5998;
-	box-shadow: 2px 2px 8px rgba(0,0,0,.4);
+	border: 1px solid #ccc;
+	color: #fff;
+
 }
 .formulario .form__btn{
 	border: none;
 	width: 80%;
 	padding: 12px 20px;
 	background: #FFAC41;
-	color: #fff;
 	margin:30px;
-	border-radius: 4px;
+	border-radius: 6px;
 	cursor: pointer;
 	outline: none;
-	font-size: 18px;
+	font-size: 16px;
 	font-weight: 700
 }
 .formulario .form__btn:hover{
@@ -466,7 +501,7 @@ header{
 	align-items: center;
 }
 /*----------------------------Media Query------------------------------*/
-@media screen and (min-width: 2560px){
+/*@media screen and (min-width: 2560px){
 	header{
 		height: 1000px;
 	}
@@ -562,7 +597,7 @@ header{
 	.footer .footer__Copy{
 		font-size: 36px;
 	}
-}
+}*/
 
 @media screen and (max-width: 1440px){
 	header{
@@ -592,80 +627,52 @@ header{
 	.Titulo{
 		font-size: 40px;
 	}
+	.acerca .Titulo{
+		font-size: 34px;
+	}
+	.acerca__de .logo__producto img{
+		margin-top: 280px;
+		width: 50%;
+	}
+	.acerca__de .producto{
+		width: 50%;
+		margin-top: 280px;
+	}
 	.acerca__de .producto .title{
-		font-size: 40px;
+		font-size: 38px;
 	}
 	.acerca__de .producto .text{
-		font-size: 22px;
-	}
-	.main .title{
-		font-size: 45px;
-	}
-	.contenedor{
-		width: 100%;
-	}
-	.contenedor .card{
-		width: 90%;
-		height: 700px;
-	}
-	.contenedor .card .card__info .card__title{
-		font-size: 35px;
-	}
-	.contenedor .card .card__info .card__text{
 		font-size: 20px;
-		margin-bottom: 40px;
-	}
-	.contenedor .card .card__info .card__btn-info{
-		font-size: 22px;
-		padding: 10px;
 	}
 	.sobre .text{
-		font-size: 30px;
+		font-size: 34px;
+	}
+	.sobre__nosotros .Aly-Finances .History__title{
+		font-size: 38px;
 	}
 	.sobre__nosotros .Aly-Finances .text{
-		font-size: 22px;
+		font-size: 20px
 	}
-	.main .sobre__nosotros .text{
-		font-size: 18px;
+	.sobre__nosotros .Logo-Aly{
+		width: 60%;
 	}
-	.section .articulo1 .title{
-		font-size: 30px;
+	.main .title{
+		font-size: 34px;
 	}
-	.section .articulo1 .text{
-		font-size: 16px;
+	.main .contenedor .info .info__title{
+		font-size: 38px;
 	}
-	.section .articulo1 .fa-facebook-f{
-		font-size: 30px;
-		padding: 10px 15px;
+	.main .contenedor .info .info__text{
+		font-size: 20px;
 	}
-	.section .articulo1 .fa-instagram{
-		font-size: 30px;
-		padding: 10px 12px;
-		
-	}
-	.section .articulo2 .title{
-		color: #fff;
-		margin-bottom: 40px;
-		font-size: 30px;
-	}
-	.section .articulo2 .text{
-		color: #fff;
-		margin-bottom: 20px;
-		border-bottom: 1px solid rgba(255,255,255,.5);
-		font-size: 16px;
-	}
-	.section .articulo2 i{
-		color: #fff;
-		font-size: 30px;
-		margin: 10px 0; 
-	} 
+
 	
 	.footer .footer__Copy{
-		font-size: 20px;
+		font-size: 22px;
 	}
 }
 
-@media screen and (max-width: 1227px){
+/*@media screen and (max-width: 1227px){
 	header .logo{
 		width: 80px;
 		margin-left: 0;
@@ -707,8 +714,8 @@ header{
 	.footer .footer__Copy{
 		font-size: 16px;
 	}
-}
-@media screen and (max-width: 1144px){
+}*/
+/*@media screen and (max-width: 1144px){
 	.contenedor{
 		width: 100%;
 	}
@@ -728,7 +735,7 @@ header{
 	.sobre__nosotros .Aly-Finances .text{
 		font-size: 16px;
 	}
-}
+}*/
 @media screen and (max-width: 1024px){
 	.main .sobre__nosotros .text{
 		font-size: 12px;
@@ -756,7 +763,7 @@ header{
 		font-size: 16px;
 	}
 }
-@media screen and (max-width: 1000px){
+/*@media screen and (max-width: 1000px){
 	.contenedor .card__text{
 		font-size: 12px;
 	}
@@ -818,8 +825,8 @@ header{
 		font-size: 14px;
 	}
 
-}
-@media screen and (max-width: 800px){
+}*/
+/*@media screen and (max-width: 800px){
 	header{
 		height: 500px;
 	}
@@ -875,7 +882,7 @@ header{
 		margin:0 auto;
 	}
 	
-}
+}*/
 @media screen and (max-width: 768px){
 	header .titulo{
 		margin-top: 150px;
@@ -931,7 +938,7 @@ header{
 		font-size: 9px;
 	}
 }
-@media screen and (max-width: 600px){
+/*@media screen and (max-width: 600px){
 	.contenedor{
 		display: flex;
 		flex-wrap: wrap;
@@ -986,7 +993,7 @@ header{
 		height: 570px;
 		margin-top: 20px;
 	}
-}
+}*/
 @media screen and (max-width: 425px){
 	.contenedor{
 		display: flex;
