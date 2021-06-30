@@ -1,25 +1,23 @@
-import logo from './logo.svg';
-import './App.css';
+import NavBar from './component/Navbar.component'
+import Hero from './component/Hero.component'
+import About from './component/About.component'
+import Feature from './component/Features.component'
+// import Carrousel from './component/carrousel.component'
+import CallToAction from './component/CallToAction.component'
+import Footer from './component/footer.component'
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <NavBar />
+      <Hero />
+      <About />
+      <Feature />
+      {/* <Carrousel /> */}
+      <CallToAction />
+      <Footer />
     </div>
-  );
+  )
 }
 
-export default App;
+export default App

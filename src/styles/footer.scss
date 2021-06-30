@@ -1,0 +1,146 @@
+.container__footer {
+  background: #000;
+  width: 100%;
+  position: relative;
+  .text {
+    color: #fff;
+  }
+  .icons {
+    color: #fff;
+    font-size: 32px;
+    position: absolute;
+    top: 40px;
+    left: 80px;
+  }
+
+  .aside__content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 100%;
+    padding: 40px;
+    .article {
+      width: 400px;
+      margin-left: 80px;
+    }
+    .article1 {
+      display: flex;
+      margin: 0 auto;
+      width: 200px;
+      flex-direction: column;
+
+      a {
+        text-decoration: none;
+        padding: 10px 0;
+      }
+      :hover {
+        color: #007ac1;
+      }
+    }
+    .article2 {
+      display: flex;
+      width: 200px;
+      flex-direction: column;
+      margin: 0 auto;
+      a {
+        text-decoration: none;
+        padding: 10px 0;
+      }
+      :hover {
+        color: #007ac1;
+      }
+    }
+  }
+  .content__img--ubication {
+    width: 350px;
+    img {
+      width: 100%;
+    }
+  }
+  .redes__footer {
+    display: flex;
+    justify-content: center;
+    .icons__redes1 {
+      color: #fff;
+      font-size: 40px;
+      margin: 10px 20px;
+    }
+    .Twitter :hover {
+      color: #00acee;
+      cursor: pointer;
+    }
+    .Facebook :hover {
+      color: #3b5998;
+      cursor: pointer;
+    }
+    .Whatsapp :hover {
+      color: #00bb2d;
+      cursor: pointer;
+    }
+    .Instagram :hover {
+      color: #f09433;
+      cursor: pointer;
+    }
+  }
+  .content__text {
+    p {
+      text-align: center;
+      font-size: 18px;
+      margin: 40px 0;
+    }
+  }
+  .content__Finances {
+    display: flex;
+    justify-content: center;
+    margin-left: 30px;
+    .color {
+      color: #ffac41;
+    }
+    .text__border {
+      color: #fff;
+      border-right: 1px solid #fff;
+      padding-right: 20px;
+    }
+    .text__border2 {
+      color: #fff;
+      padding-left: 20px;
+    }
+    p {
+      text-align: center;
+    }
+  }
+  .boton-arriba {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    border-radius: 10px;
+    background: #ffac41;
+    transition: 0.2s;
+    animation: popup 2s ease-in-out;
+    width: 45px;
+    transform: rotate(180deg);
+    box-shadow: 0 0 10px -1px hsl(0deg 0% 100% / 50%);
+    z-index: 1000000;
+    transition: background-color 0.35s;
+    -webkit-animation: to-top 0.75s linear infinite alternate;
+    animation: to-top 0.75s linear infinite alternate;
+  }
+
+  @keyframes popup {
+    0% {
+      width: 0px;
+    }
+    25% {
+      width: 25px;
+    }
+    50% {
+      width: 100px;
+    }
+    75% {
+      width: 75px;
+    }
+    100% {
+      width: 70px;
+    }
+  }
+}
