@@ -4,7 +4,6 @@ import Producto from '../assets/producto.png'
 import Producto1 from '../assets/producto1.png'
 import Producto2 from '../assets/producto2.png'
 import Producto3 from '../assets/producto3.png'
-import '../styles/carrousel.scss'
 
 function Carrousel() {
   return (
@@ -90,4 +89,4 @@ function Carrousel() {
     </div>
   )
 }
-export default Carrousel
+export default React.memo(Carrousel)

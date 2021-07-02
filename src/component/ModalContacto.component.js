@@ -2,7 +2,6 @@ import React from 'react'
 import Modal from './Modal.component'
 import { MdClose as CloseIcon } from 'react-icons/md'
 import Logo from '../assets/logo.png'
-import '../styles/ModalContacto.scss'
 
 function ModalContacto({ closeModal }) {
   return (
@@ -46,4 +45,4 @@ function ModalContacto({ closeModal }) {
     </Modal>
   )
 }
-export default ModalContacto
+export default React.memo(ModalContacto)

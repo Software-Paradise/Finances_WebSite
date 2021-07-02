@@ -1,10 +1,10 @@
 import React from 'react'
 import ModalContacto from './ModalContacto.component'
 import useModal from '../hook/useModal'
-import '../styles/CallToAction.scss'
 
 function CallToAction() {
   const { modalIsOpen, openModal, closeModal } = useModal()
+
   return (
     <div>
       <div className="content__action">
@@ -19,4 +19,4 @@ function CallToAction() {
     </div>
   )
 }
-export default CallToAction
+export default React.memo(CallToAction)

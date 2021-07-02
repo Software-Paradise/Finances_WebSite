@@ -2,7 +2,6 @@ import React from 'react'
 import WebMovil from '../assets/mobile.png'
 import Money from '../assets/moneyTime.png'
 import TechnicalSupport from '../assets/soport.png'
-import '../styles/About.scss'
 
 function About() {
   return (
@@ -47,4 +46,4 @@ function About() {
     </div>
   )
 }
-export default About
+export default React.memo(About)

@@ -1,0 +1,27 @@
+.content__error {
+  width: 100%;
+  height: 100vh;
+  .nav__error {
+    background: #222831;
+    margin: 0;
+    display: flex;
+    padding: 10px 0;
+
+    .home {
+      text-decoration: none;
+      background: #ffac41;
+      color: #fff;
+      padding: 10px;
+      margin: 5px 20px;
+      border-radius: 10px;
+      outline: none;
+      .icon__home {
+        font-size: 30px;
+      }
+    }
+  }
+  img {
+    width: 100%;
+    height: 90vh;
+  }
+}

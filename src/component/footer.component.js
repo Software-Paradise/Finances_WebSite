@@ -5,8 +5,6 @@ import { FaFacebook } from 'react-icons/fa'
 import { IoLogoWhatsapp } from 'react-icons/io5'
 import { FaInstagram } from 'react-icons/fa'
 import Flecha from '../assets/arrow-up.306b62a9.svg'
-// import Ubicacion from '../assets/ubicacion.png'
-import '../styles/footer.scss'
 
 function Footer() {
   return (
@@ -14,59 +12,71 @@ function Footer() {
       <div className="content__footer">
         <aside className="aside__content">
           <article className="article">
-            <MdLocationOn className="icons" />
+            <MdLocationOn className="icon__ubicacion" />
+            <h2 className="title__ubicaction">Ubicacion</h2>
+            <MdLocationOn className="icon" />
             <p className="text">
-              Frente el club terraza edificio
-              <br /> Discover Empresa Aly System
+              Frente el club terraza edificio Discover Empresa Aly System
+            </p>
+            <MdLocationOn className="icon" />
+            <p className="text">
+              Edificio Torrez, Paseo Colón. Piso No.9, Oficina No.909. San José,
+              Costa Rica
             </p>
           </article>
           <article className="article1">
-            <a href="/" className="text">
-              2250-3020
-            </a>
-            <a className="text" href="/">
-              www.alySystem.com
-            </a>
             <a className="text" href="/">
               Mas acerca de Finances
             </a>
-          </article>
-          <article className="article2">
+
             <a className="text" href="/">
               Otros Productos
             </a>
-            <a className="text" href="/">
-              Soporte Tecnico
-            </a>
+
             <a className="text" href="/">
               Terminos y Condiciones
             </a>
           </article>
-        </aside>
+          <section className="redes__footer">
+            <h2 className="title__redes">Redes</h2>
+            <a
+              href="https://twitter.com/AlySystem_1?s=09"
+              rel="noreferrer"
+              target="_blank"
+            >
+              <FaTwitter className="icons__redes1 Twitter" />
+            </a>
+            <a
+              href="https://www.facebook.com/AlySystemTechnology"
+              rel="noreferrer"
+              target="_blank"
+            >
+              <FaFacebook className="icons__redes1 Facebook" />
+            </a>
 
+            <a
+              href="https://www.instagram.com/alysystem_1/"
+              rel="noreferrer"
+              target="_blank"
+            >
+              <FaInstagram className="icons__redes1 Instagram" />
+            </a>
+            <a
+              className="soporte"
+              href="https://api.whatsapp.com/send/?phone=%2B50660727720&text&app_absent=0"
+              rel="noreferrer"
+              target="_blank"
+            >
+              <IoLogoWhatsapp className="icons__redes1 Whatsapp" />
+              Contactar a soporte
+            </a>
+          </section>
+        </aside>
         <footer className="content__footer-Description">
-          <div className="redes__footer">
-            <FaTwitter className="icons__redes1 Twitter" />
-            <FaFacebook className="icons__redes1 Facebook" />
-            <IoLogoWhatsapp className="icons__redes1 Whatsapp" />
-            <FaInstagram className="icons__redes1 Instagram" />
-          </div>
           <div className="content__text">
             <p className="text">Copyright © 2021 Aly System</p>
           </div>
-          <div className="content__Finances">
-            <p className="text__border">
-              <span className="color">Aly</span> Finances
-            </p>
-            <p className="text__border2">Politica de Privacidad</p>
-          </div>
-          {/* <div className="content__img--ubication">
-            <img
-              className="img__ubication"
-              src={Ubicacion}
-              alt="ubicacion aly system"
-            />
-          </div> */}
+
           <a href="#principio">
             <img
               src={Flecha}
@@ -80,4 +90,4 @@ function Footer() {
     </div>
   )
 }
-export default Footer
+export default React.memo(Footer)

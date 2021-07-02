@@ -2,7 +2,6 @@ import React from 'react'
 import Logo from '../assets/logo.png'
 import ModalContacto from './ModalContacto.component'
 import useModal from '../hook/useModal'
-import '../styles/Navbar.scss'
 
 function NavBar() {
   const { modalIsOpen, openModal, closeModal } = useModal()
@@ -21,15 +20,15 @@ function NavBar() {
               <a href="#features">Producto</a>
             </li>
             <li>
-              <button className="Contacto__modal" onClick={openModal}>
+              <button onClick={openModal} className="Contacto__modal">
                 Contacto
               </button>
+              {modalIsOpen && <ModalContacto closeModal={closeModal} />}
             </li>
           </ul>
-          {modalIsOpen && <ModalContacto closeModal={closeModal} />}
         </nav>
       </section>
     </div>
   )
 }
-export default NavBar
+export default React.memo(NavBar)

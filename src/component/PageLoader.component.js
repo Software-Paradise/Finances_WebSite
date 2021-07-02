@@ -1,6 +1,5 @@
 import React from 'react'
 import Loader from '../component/Loader.component'
-import '../styles/PageLoader.scss'
 
 function PageLoader() {
   return (
@@ -9,4 +8,4 @@ function PageLoader() {
     </div>
   )
 }
-export default PageLoader
+export default React.memo(PageLoader)

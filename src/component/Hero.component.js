@@ -2,7 +2,6 @@ import React from 'react'
 import Multiplataforma from '../assets/multiplataforma.png'
 import ModalContacto from './ModalContacto.component'
 import useModal from '../hook/useModal'
-import '../styles/Hero.scss'
 
 function Hero() {
   const { modalIsOpen, openModal, closeModal } = useModal()
@@ -16,7 +15,7 @@ function Hero() {
           Plataforma Financiera
           <br /> Confiable
         </h3>
-        <p className="content__text">
+        <p className="content__descripcion">
           Nuestro Proposito es ser un producto financiero que <br />
           maneje todas las contabilidades de las empresas del
           <br /> mundo
@@ -35,4 +34,4 @@ function Hero() {
     </div>
   )
 }
-export default Hero
+export default React.memo(Hero)
