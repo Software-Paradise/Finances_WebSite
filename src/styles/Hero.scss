@@ -1,0 +1,66 @@
+.content__hero {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  background-color: #222831;
+  height: 90vh;
+  .content__info {
+    margin: 100px 0 0 70px;
+    .title__header {
+      font-size: 60px;
+      color: #fff;
+      margin-bottom: 40px;
+      .color {
+        color: #ffac41;
+      }
+    }
+    .title__secondary {
+      color: #fff;
+      font-size: 32px;
+      margin: 40px 0;
+      font-weight: 300;
+    }
+    .content__descripcion {
+      color: #fff;
+    }
+    .btn__hero {
+      border-radius: 50px;
+      font-weight: 500;
+      font-size: 18px;
+      margin-top: 30px;
+      text-transform: uppercase;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 390px;
+      background-color: #ffac41;
+      border: none;
+      outline: none;
+      padding: 15px 20px;
+      cursor: pointer;
+      transition: all 0.25s;
+      position: relative;
+      white-space: nowrap;
+
+      &:active {
+        transform: scale(0.95);
+      }
+
+      &:hover::before {
+        content: '';
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 0;
+        bottom: 0;
+        background-color: rgba($color: #000000, $alpha: 0.2);
+      }
+    }
+  }
+  .img__header {
+    width: 1000px;
+    margin-top: 30px;
+    img {
+      width: 100%;
+    }
+  }
+}

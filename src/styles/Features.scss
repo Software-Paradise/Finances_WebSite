@@ -1,0 +1,29 @@
+.container__feature {
+  background-color: #222831;
+  height: 100vh;
+  display: grid;
+  display: flex;
+  overflow: hidden;
+  align-items: center;
+  .content__feature {
+    margin: 0 auto;
+    width: 500px;
+    height: 400px;
+    .title__feature {
+      margin: 0px auto;
+      font-size: 30px;
+      color: #fff;
+      outline: none;
+    }
+    .title__list {
+      color: #fff;
+      font-size: 20px;
+      margin: 10px 0;
+    }
+    .description__list {
+      color: #fff;
+      font-size: 16px;
+      margin: 10px 0;
+    }
+  }
+}

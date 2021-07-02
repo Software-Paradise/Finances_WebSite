@@ -1,0 +1,33 @@
+.modal__overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  padding: 32px;
+  display: flex;
+  justify-content: center;
+  background-color: rgba(#393e46, 0.85);
+  z-index: 99;
+}
+
+.modal__content {
+  border-radius: 10px;
+  position: relative;
+  background-color: #222831;
+  padding: 8px 16px;
+  overflow: auto;
+  max-height: 570px;
+}
+
+.hr__modal {
+  margin: 10px 0;
+}
+.modal__close--icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50px;
+  background: #383c44;
+  // justify-content: flex-star;
+  color: #fff;
+}
