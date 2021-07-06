@@ -1,29 +1,50 @@
 .content__hero {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  background-color: #222831;
+  background-color: $BackgroundMain;
   height: 90vh;
+  position: relative;
   .content__info {
     margin: 100px 0 0 70px;
     .title__header {
-      font-size: 60px;
-      color: #fff;
-      margin-bottom: 40px;
       .color {
-        color: #ffac41;
+        color: $ColorPrimary;
+      }
+    }
+
+    .typing-effect {
+      width: 12ch;
+      font-family: monospace;
+      font-size: 60px;
+      color: $ColorSecondary;
+      margin-bottom: 40px;
+      animation: typing 2s steps(12), blink 0.3s step-end infinite alternate;
+      white-space: nowrap;
+      overflow: hidden;
+      border-right: 3px solid;
+    }
+    @keyframes typing {
+      from {
+        width: 0;
+      }
+    }
+    @keyframes blink {
+      50% {
+        border-color: transparent;
       }
     }
     .title__secondary {
-      color: #fff;
+      color: $ColorSecondary;
       font-size: 32px;
       margin: 40px 0;
       font-weight: 300;
     }
     .content__descripcion {
-      color: #fff;
+      color: $ColorSecondary;
+      font-size: 13pt;
     }
     .btn__hero {
-      border-radius: 50px;
+      border-radius: $BorderRadiusSecondary;
       font-weight: 500;
       font-size: 18px;
       margin-top: 30px;
@@ -32,7 +53,7 @@
       justify-content: center;
       align-items: center;
       width: 390px;
-      background-color: #ffac41;
+      background-color: $ColorPrimary;
       border: none;
       outline: none;
       padding: 15px 20px;
@@ -52,7 +73,7 @@
         right: 0;
         top: 0;
         bottom: 0;
-        background-color: rgba($color: #000000, $alpha: 0.2);
+        background-color: rgba($BackgroundBlack, $alpha: 0.2);
       }
     }
   }

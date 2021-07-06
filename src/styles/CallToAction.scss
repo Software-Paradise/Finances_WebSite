@@ -1,19 +1,19 @@
 .content__action {
-  background: rgba(0, 0, 0, 0.9);
   width: 100%;
+  background: $BackgroundDegradient2;
   display: flex;
   flex-direction: column;
   padding: 60px 0;
   .title__action {
     text-align: center;
-    color: #fff;
+    color: $ColorSecondary;
     padding: 30px 0 0 0;
   }
   .button__action {
     margin: 20px auto;
-    border-radius: 50px;
+    border-radius: $BorderRadiusSecondary;
     font-weight: 500;
-    color: #000;
+    color: $BackgroundBlack;
     text-decoration: none;
     font-size: 16px;
     text-transform: uppercase;
@@ -21,12 +21,15 @@
     justify-content: center;
     align-items: center;
     width: 300px;
-    background-color: #ffac41;
+    background: $ColorPrimary;
+    // background: linear-gradient(150deg, #fff, $ColorPrimary, #fff);
+    // background-size: 400% 300%;
+    // animation: BgGradient 3s ease infinite;
     border: none;
     outline: none;
-    padding: 10px 20px;
+    padding: 20px;
     cursor: pointer;
-    transition: all 0.25s;
+    transition: all 0.5s;
     position: relative;
     white-space: nowrap;
 
@@ -41,7 +44,18 @@
       right: 0;
       top: 0;
       bottom: 0;
-      background-color: rgba($color: #000000, $alpha: 0.2);
+      background-color: rgba($BackgroundBlack, $alpha: 0.2);
     }
   }
 }
+// @keyframes BgGradient {
+//   0% {
+//     background-position: 0% 50%;
+//   }
+//   50% {
+//     background-position: 100% 50%;
+//   }
+//   100% {
+//     background-position: 0% 50%;
+//   }
+// }

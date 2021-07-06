@@ -1,27 +1,46 @@
 .content__error {
   width: 100%;
-  height: 100vh;
+  .title__error {
+    text-align: center;
+  }
+  .decription__error {
+    text-align: center;
+    font-size: 18px;
+  }
+  .home {
+    text-decoration: none;
+    color: $BackgroundBlack;
+    margin: 0 30px;
+    .icon__home {
+      font-size: 30px;
+      position: absolute;
+      top: 165px;
+      left: 1160px;
+    }
+  }
+  .home:hover {
+    color: $ColorPrimary;
+  }
+  .home__text {
+    color: $BackgroundBlack;
+    text-decoration: none;
+  }
+  .home__text:hover {
+    color: $ColorPrimary;
+  }
   .nav__error {
-    background: #222831;
-    margin: 0;
-    display: flex;
-    padding: 10px 0;
-
-    .home {
-      text-decoration: none;
-      background: #ffac41;
-      color: #fff;
-      padding: 10px;
-      margin: 5px 20px;
-      border-radius: 10px;
-      outline: none;
-      .icon__home {
-        font-size: 30px;
+    background: $BackgroundMain;
+    .content__logo {
+      width: 100px;
+      img {
+        width: 100%;
+        height: 10vh;
+        padding: 10px 0;
       }
     }
   }
   img {
     width: 100%;
-    height: 90vh;
+    height: 60vh;
   }
 }

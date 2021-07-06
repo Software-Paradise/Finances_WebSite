@@ -13,6 +13,7 @@ function ModalContacto({ closeModal }) {
         <div className="content__img-logo">
           <img src={Logo} alt="Logo finances" />
         </div>
+        <hr className="content__line" />
         <form className="form__container">
           <label className="form__label">Nombre</label>
           <input

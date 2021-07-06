@@ -17,7 +17,6 @@ function Feature() {
       <div className="container__feature" id="features">
         <section className="content__feature">
           <h2 className="title__feature">Beneficios y Caracteristicas</h2>
-
           <details>
             <summary className="title__list">
               Gestion optimizada del negocio

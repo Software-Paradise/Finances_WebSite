@@ -1,9 +1,11 @@
 .content__carrousel {
-  background-color: #222831;
+  background-color: $BackgroundMain;
+  display: flex;
+  align-items: center;
   img {
     height: 400px;
   }
   .content__img {
-    width: 900px;
+    width: 800px;
   }
 }

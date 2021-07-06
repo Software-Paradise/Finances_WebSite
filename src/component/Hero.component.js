@@ -7,10 +7,12 @@ function Hero() {
   const { modalIsOpen, openModal, closeModal } = useModal()
   return (
     <div className="content__hero">
-      <section className="content__info animate__animated animate__bounceInLeft">
-        <h1 className="title__header">
-          <span className="color">ALY</span> FINANCES
-        </h1>
+      <section className="content__info ">
+        <div className="title__header wrapper">
+          <h1 className="typing-effect">
+            <span className="color">ALY</span> FINANCES
+          </h1>
+        </div>
         <h3 className="title__secondary">
           Plataforma Financiera
           <br /> Confiable
@@ -25,7 +27,7 @@ function Hero() {
         </button>
         {modalIsOpen && <ModalContacto closeModal={closeModal} />}
       </section>
-      <section className="img__header animate__animated animate__lightSpeedInLeft">
+      <section className="img__header ">
         <img
           src={Multiplataforma}
           alt="imagen del producto en mobile y desktop"

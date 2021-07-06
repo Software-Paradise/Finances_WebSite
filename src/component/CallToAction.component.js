@@ -9,9 +9,12 @@ function CallToAction() {
     <div>
       <div className="content__action">
         <h1 className="title__action">
-          ¿Estás Listo Para Administrar Tu Negocio?
+          ¿Estás listo para administrar tu negocio?
         </h1>
-        <button onClick={openModal} className="button__action">
+        <button
+          onClick={openModal}
+          className="button__action animate__animated animate__pulse animate__infinite	infinite"
+        >
           Registrate ya!!!
         </button>
         {modalIsOpen && <ModalContacto closeModal={closeModal} />}

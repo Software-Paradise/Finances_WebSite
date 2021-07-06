@@ -1,12 +1,13 @@
 .container__footer {
-  background: #000;
+  background: $BackgroundBlack;
   width: 100%;
   position: relative;
   .text {
-    color: #fff;
+    color: $ColorSecondary;
+    font-size: 18px;
   }
   .icons {
-    color: #fff;
+    color: $ColorSecondary;
     font-size: 32px;
     position: absolute;
     top: 40px;
@@ -20,27 +21,28 @@
     padding: 40px;
     .article {
       width: 500px;
-      border-right: 1px solid #ffac41;
+      border-right: 1px solid $ColorPrimary;
       .title__ubicaction {
-        color: #ffac41;
-        margin-bottom: 40px;
+        color: $ColorPrimary;
+        margin: 0 0 40px 80px;
       }
-      .icon__ubicacion {
-        color: #fff;
-        font-size: 40px;
-        position: absolute;
-        left: 0;
+      .text__ubicaton {
+        color: $ColorSecondary;
+        margin-left: 80px;
+        font-size: 18px;
+        font-weight: 300;
       }
       .icon {
-        color: #fff;
+        color: $ColorSecondary;
         font-size: 24px;
         position: absolute;
         left: 0;
+        margin-left: 80px;
       }
     }
     .article1 {
       display: flex;
-      border-right: 1px solid #ffac41;
+      border-right: 1px solid $ColorPrimary;
       width: 600px;
       align-items: center;
       flex-direction: column;
@@ -49,7 +51,7 @@
         margin-top: 30px;
       }
       :hover {
-        color: #ffac41;
+        color: $ColorPrimary;
       }
     }
   }
@@ -59,50 +61,51 @@
   justify-content: center;
   align-items: center;
   .title__redes {
-    color: #ffac41;
+    color: $ColorPrimary;
     position: absolute;
     top: 45px;
   }
   .soporte {
-    color: #fff;
+    color: $ColorSecondary;
     padding: 0;
     width: 300px;
     outline: none;
     border: none;
-    border: 1px solid #fff;
-    border-radius: 10px;
+    border: 1px solid $ColorSecondary;
+    border-radius: $BorderRadiusSecondary;
     height: 60px;
     font-weight: 700;
     text-transform: uppercase;
     text-decoration: none;
     position: absolute;
-    top: 170px;
+    top: 190px;
+    transition: ease 0.7s;
   }
 
   .soporte:hover {
-    background: #fff;
-    color: #00bb2d;
+    background: $ColorSecondary;
+    color: $ColorWhatsapp;
     .Whatsapp {
-      color: #00bb2d;
+      color: $ColorWhatsapp;
     }
   }
 
   .icons__redes1 {
-    color: #fff;
+    color: $ColorSecondary;
     font-size: 40px;
     margin: 10px 20px;
   }
   .Twitter :hover {
-    color: #00acee;
+    color: $ColorTwitter;
     cursor: pointer;
   }
   .Facebook :hover {
-    color: #3b5998;
+    color: $ColorFacebook;
     cursor: pointer;
   }
 
   .Instagram :hover {
-    color: #f09433;
+    color: $ColorInstagram;
     cursor: pointer;
   }
 }
@@ -113,7 +116,7 @@
     text-align: center;
     font-size: 18px;
     margin: 40px 0 20px;
-    color: #ffac41;
+    color: $ColorPrimary;
   }
 }
 
@@ -122,33 +125,14 @@
   bottom: 20px;
   right: 20px;
   width: 50px;
-  border-radius: 10px;
-  background: #ffac41;
+  border-radius: $BorderRadiusSmall;
+  background: $ColorPrimary;
   transition: 0.2s;
   animation: popup 2s ease-in-out;
-  width: 45px;
+  width: 40px;
+  height: 38px;
   transform: rotate(180deg);
   box-shadow: 0 0 10px -1px hsl(0deg 0% 100% / 50%);
   z-index: 1000000;
   transition: background-color 0.35s;
-  -webkit-animation: to-top 0.75s linear infinite alternate;
-  animation: to-top 0.75s linear infinite alternate;
-}
-
-@keyframes popup {
-  0% {
-    width: 0px;
-  }
-  25% {
-    width: 25px;
-  }
-  50% {
-    width: 100px;
-  }
-  75% {
-    width: 75px;
-  }
-  100% {
-    width: 70px;
-  }
 }

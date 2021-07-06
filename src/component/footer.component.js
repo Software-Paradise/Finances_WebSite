@@ -1,41 +1,43 @@
 import React from 'react'
 import { MdLocationOn } from 'react-icons/md'
+import { Link } from 'react-router-dom'
 import { FaTwitter } from 'react-icons/fa'
 import { FaFacebook } from 'react-icons/fa'
 import { IoLogoWhatsapp } from 'react-icons/io5'
+import MasDeFinances from '../component/ModalMasDeFinances.component'
 import { FaInstagram } from 'react-icons/fa'
 import Flecha from '../assets/arrow-up.306b62a9.svg'
+import useModal from '../hook/useModal'
 
 function Footer() {
+  const { modalIsOpen, openModal, closeModal } = useModal()
   return (
     <div className="container__footer">
       <div className="content__footer">
         <aside className="aside__content">
           <article className="article">
-            <MdLocationOn className="icon__ubicacion" />
-            <h2 className="title__ubicaction">Ubicacion</h2>
+            <h2 className="title__ubicaction">Ubicación</h2>
             <MdLocationOn className="icon" />
-            <p className="text">
-              Frente el club terraza edificio Discover Empresa Aly System
+            <p className="text__ubicaton">
+              Frente el club terraza <br /> edificio Discover Empresa Aly System
             </p>
             <MdLocationOn className="icon" />
-            <p className="text">
-              Edificio Torrez, Paseo Colón. Piso No.9, Oficina No.909. San José,
-              Costa Rica
+            <p className="text__ubicaton">
+              Edificio Torrez, Paseo Colón.
+              <br /> Piso No.9, Oficina No.909. San José, Costa Rica
             </p>
           </article>
           <article className="article1">
-            <a className="text" href="/">
+            <Link onClick={openModal} className="text">
               Mas acerca de Finances
-            </a>
+            </Link>
+            {modalIsOpen && <MasDeFinances closeModal={closeModal} />}
 
             <a className="text" href="/">
               Otros Productos
             </a>
 
-            <a className="text" href="/">
-              Terminos y Condiciones
-            </a>
+            <Link className="text">Terminos y Condiciones</Link>
           </article>
           <section className="redes__footer">
             <h2 className="title__redes">Redes</h2>
@@ -77,10 +79,10 @@ function Footer() {
             <p className="text">Copyright © 2021 Aly System</p>
           </div>
 
-          <a href="#principio">
+          <a href="#Home">
             <img
               src={Flecha}
-              class="boton-arriba"
+              className="boton-arriba "
               alt="arrow up"
               title="Ir al inicio"
             />

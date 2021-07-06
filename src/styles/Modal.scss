@@ -7,17 +7,18 @@
   padding: 32px;
   display: flex;
   justify-content: center;
-  background-color: rgba(#393e46, 0.85);
+  background-color: rgba($BackgroundSecondary, 0.85);
   z-index: 99;
 }
 
 .modal__content {
-  border-radius: 10px;
+  border-radius: $BorderRadiusSmall;
   position: relative;
-  background-color: #222831;
+  background-color: $BackgroundMain;
   padding: 8px 16px;
   overflow: auto;
-  max-height: 570px;
+  // max-height: 570px;
+  box-shadow: 6px 6px 5px;
 }
 
 .hr__modal {
@@ -27,7 +28,7 @@
   width: 32px;
   height: 32px;
   border-radius: 50px;
-  background: #383c44;
-  // justify-content: flex-star;
-  color: #fff;
+  background: $BackgroundSecondary;
+  cursor: pointer;
+  color: $ColorSecondary;
 }
