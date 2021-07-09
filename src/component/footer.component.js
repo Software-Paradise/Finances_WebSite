@@ -6,7 +6,8 @@ import { FaFacebook } from 'react-icons/fa'
 import { IoLogoWhatsapp } from 'react-icons/io5'
 import MasDeFinances from '../component/ModalMasDeFinances.component'
 import { FaInstagram } from 'react-icons/fa'
-import Flecha from '../assets/arrow-up.306b62a9.svg'
+// import Flecha from '../assets/arrow-up.306b62a9.webp'
+import { IoIosArrowUp } from 'react-icons/io'
 import useModal from '../hook/useModal'
 
 function Footer() {
@@ -33,36 +34,40 @@ function Footer() {
             </Link>
             {modalIsOpen && <MasDeFinances closeModal={closeModal} />}
 
-            <a className="text" href="/">
+            <Link className="text" to="/">
               Otros Productos
-            </a>
+            </Link>
 
-            <Link className="text">Terminos y Condiciones</Link>
+            <Link to="/" className="text">
+              Terminos y Condiciones
+            </Link>
           </article>
           <section className="redes__footer">
             <h2 className="title__redes">Redes</h2>
-            <a
-              href="https://twitter.com/AlySystem_1?s=09"
-              rel="noreferrer"
-              target="_blank"
-            >
-              <FaTwitter className="icons__redes1 Twitter" />
-            </a>
-            <a
-              href="https://www.facebook.com/AlySystemTechnology"
-              rel="noreferrer"
-              target="_blank"
-            >
-              <FaFacebook className="icons__redes1 Facebook" />
-            </a>
+            <div className="redes">
+              <a
+                href="https://twitter.com/AlySystem_1?s=09"
+                rel="noreferrer"
+                target="_blank"
+              >
+                <FaTwitter className="icons__redes1 Twitter" />
+              </a>
+              <a
+                href="https://www.facebook.com/AlySystemTechnology"
+                rel="noreferrer"
+                target="_blank"
+              >
+                <FaFacebook className="icons__redes1 Facebook" />
+              </a>
 
-            <a
-              href="https://www.instagram.com/alysystem_1/"
-              rel="noreferrer"
-              target="_blank"
-            >
-              <FaInstagram className="icons__redes1 Instagram" />
-            </a>
+              <a
+                href="https://www.instagram.com/alysystem_1/"
+                rel="noreferrer"
+                target="_blank"
+              >
+                <FaInstagram className="icons__redes1 Instagram" />
+              </a>
+            </div>
             <a
               className="soporte"
               href="https://api.whatsapp.com/send/?phone=%2B50660727720&text&app_absent=0"
@@ -80,12 +85,7 @@ function Footer() {
           </div>
 
           <a href="#Home">
-            <img
-              src={Flecha}
-              className="boton-arriba "
-              alt="arrow up"
-              title="Ir al inicio"
-            />
+            <IoIosArrowUp className="boton-arriba" />
           </a>
         </footer>
       </div>

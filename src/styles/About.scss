@@ -1,20 +1,15 @@
 .container__about {
   width: 100%;
   background-color: $BackgroundAbout;
-  height: 100vh;
-  display: flex;
-  align-items: flex-end;
-  .content__about {
-    padding: 20px 0;
-    background: $BackgroundDegradient;
-    border-radius: $BorderRadiusPrimary;
-    width: 1200px;
-    margin: 0 auto;
-    position: absolute;
-    top: 720px;
-    left: 260px;
-    border: 2px solid $border;
+  padding: 20px 0;
 
+  .content__about {
+    padding: 10px 0;
+    margin: 20px auto;
+    width: 1000px;
+    border: 2px solid #ccc;
+    background-color: $BackgroundDegradient2;
+    border-radius: 20px;
     .title__about {
       text-align: center;
       margin: 20px 0 40px 0;
@@ -26,12 +21,13 @@
       color: $ColorDegradient;
       text-align: center;
       padding: 0 40px;
+      // width: 100%;
       font-size: 24px;
     }
     .button {
       display: flex;
       border-radius: $BorderRadiusSecondary;
-      font-weight: 500;
+      font-weight: 700;
       margin: 0 auto;
       font-size: 18px;
       margin-top: 30px;
@@ -42,25 +38,18 @@
       background-color: $ColorPrimary;
       border: none;
       outline: none;
-      padding: 12px 20px;
+      padding: 15px 20px;
       cursor: pointer;
-      transition: all 0.25s;
+      transition: all 0.5s;
       position: relative;
+      border: 1px solid $ColorPrimary;
       white-space: nowrap;
-
-      &:active {
-        transform: scale(0.95);
-      }
-
-      &:hover::before {
-        content: '';
-        position: absolute;
-        left: 0;
-        right: 0;
-        top: 0;
-        bottom: 0;
-        background-color: rgba($BackgroundBlack, $alpha: 0.2);
-      }
+    }
+    .button:hover {
+      background: rgba(0, 0, 0, 0.1);
+      border: 1px solid #fff;
+      color: #fff;
+      width: 400px;
     }
   }
   .content__description--img {
@@ -73,7 +62,7 @@
     display: flex;
     justify-content: space-evenly;
     img {
-      width: 125px;
+      width: 130px;
       margin: 20px 0;
     }
     .card__about--multiplataforma,
@@ -91,16 +80,231 @@
       text-align: center;
       font-size: 30px;
       padding: 5px 0;
+      font-weight: 500;
       width: 100%;
       background: $BackgroundGray;
     }
     .description {
       margin: 0 auto;
-      width: 100%;
-      padding: 10px;
+      width: 90%;
+      padding: 10px 0;
       color: $ColorSecondary;
       text-align: center;
       font-size: 18px;
+    }
+  }
+}
+@media screen and (max-width: 1440px) {
+  .container__about {
+    padding: 0;
+    .content__about {
+      padding: 10px 0;
+      width: 1000px;
+      top: 590px;
+      left: 180px;
+
+      .title__about {
+        font-size: 36px;
+        margin: 10px 0;
+      }
+      .description__about {
+        font-size: 20px;
+        text-align: justify;
+      }
+      .button {
+        font-size: 18px;
+        margin: 10px auto;
+      }
+    }
+    .content__description--img {
+      img {
+        width: 100px;
+      }
+      .card__about--multiplataforma,
+      .card__about--money,
+      .card__about--soporte {
+        padding: 10px 0;
+        width: 300px;
+        height: 350px;
+        margin: 0 10px;
+        border-radius: $BorderRadiusPrimary;
+        box-shadow: 2px 2px 6px $BackgroundGray;
+      }
+
+      .title {
+        font-size: 24px;
+      }
+      .description {
+        width: 93%;
+        font-size: 16px;
+        text-align: justify;
+      }
+    }
+  }
+}
+@media screen and (max-width: 1440px) {
+  .container__about {
+    width: 100%;
+    padding: 20px 0;
+    .content__description--img {
+      img {
+        width: 100px;
+      }
+      .card__about--multiplataforma,
+      .card__about--money,
+      .card__about--soporte {
+        margin: 0 auto;
+      }
+    }
+  }
+}
+@media screen and (max-width: 1024px) {
+  .container__about {
+    width: 100%;
+    .content__about {
+      padding: 10px 0;
+      width: 800px;
+      .title__about {
+        font-size: 32px;
+        margin: 10px 0;
+      }
+      .description__about {
+        font-size: 18px;
+      }
+      .button {
+        width: 280px;
+        padding: 10px;
+      }
+    }
+    .content__description--img {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      img {
+        width: 100px;
+      }
+      .card__about--multiplataforma,
+      .card__about--money,
+      .card__about--soporte {
+        margin: 0 auto;
+      }
+      .card__about--soporte {
+        margin: 20px auto;
+      }
+    }
+  }
+}
+@media screen and (max-width: 768px) {
+  .container__about {
+    width: 100%;
+    .content__about {
+      padding: 10px 0;
+      width: 600px;
+      top: 520px;
+      left: 80px;
+      .title__about {
+        font-size: 32px;
+        margin: 10px 0;
+      }
+      .description__about {
+        font-size: 18px;
+      }
+      .button {
+        width: 280px;
+        padding: 10px;
+      }
+    }
+    .content__description--img {
+      .card__about--multiplataforma,
+      .card__about--money,
+      .card__about--soporte {
+        height: 320px;
+      }
+
+      .description {
+        width: 93%;
+        font-size: 14px;
+      }
+    }
+  }
+}
+@media screen and (max-width: 650px) {
+  .container__about {
+    .content__about {
+      .title__about {
+        font-size: 32px;
+        margin: 10px 0;
+      }
+      .description__about {
+        font-size: 18px;
+      }
+      .button {
+        width: 280px;
+        padding: 10px;
+      }
+    }
+    .content__description--img {
+      display: grid;
+      grid-template-columns: 1fr;
+      .card__about--multiplataforma,
+      .card__about--money,
+      .card__about--soporte {
+        margin: 20px auto;
+      }
+    }
+  }
+}
+@media screen and (max-width: 580px) {
+  .container__about {
+    .content__about {
+      width: 500px;
+    }
+  }
+}
+@media screen and (max-width: 425px) {
+  .container__about {
+    .content__about {
+      width: 400px;
+    }
+  }
+}
+@media screen and (max-width: 375px) {
+  .container__about {
+    .content__about {
+      background-color: $BackgroundAbout;
+      border: none;
+      width: 94%;
+      top: 510px;
+      left: 9px;
+      .title__about {
+        font-size: 26px;
+        width: 100%;
+        margin: 10px 0;
+      }
+      .description__about {
+        font-size: 14px;
+      }
+      .button {
+        width: 220px;
+        padding: 10px;
+        font-size: 14px;
+      }
+    }
+  }
+}
+@media screen and (max-width: 320px) {
+  .container__about {
+    .content__about {
+      top: 480px;
+      // left: 10px;
+      // text-align: justify;
+    }
+    .content__description--img {
+      .card__about--multiplataforma,
+      .card__about--money,
+      .card__about--soporte {
+        width: 270px;
+        height: 340px;
+      }
     }
   }
 }

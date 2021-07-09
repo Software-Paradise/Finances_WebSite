@@ -1,7 +1,7 @@
 import React from 'react'
 import Modal from './Modal.component'
 import { MdClose as CloseIcon } from 'react-icons/md'
-import Logo from '../assets/logo.png'
+import Logo from '../assets/logo.webp'
 
 function ModalContacto({ closeModal }) {
   return (
@@ -13,9 +13,10 @@ function ModalContacto({ closeModal }) {
         <div className="content__img-logo">
           <img src={Logo} alt="Logo finances" />
         </div>
-        <hr className="content__line" />
         <form className="form__container">
-          <label className="form__label">Nombre</label>
+          <label htmlFor="nombre" className="form__label">
+            Nombre
+          </label>
           <input
             type="text"
             placeholder="Ingrese su nombre completo"
@@ -23,7 +24,9 @@ function ModalContacto({ closeModal }) {
             className="form__input"
           />
           <br />
-          <label className="form__label">Apellidos</label>
+          <label htmlFor="apellidos" className="form__label">
+            Apellidos
+          </label>
           <input
             type="text"
             placeholder="Ingrese sus apellidos"
@@ -31,7 +34,9 @@ function ModalContacto({ closeModal }) {
             className="form__input"
           />
           <br />
-          <label className="form__label">Correo</label>
+          <label htmlFor="correo" className="form__label">
+            Correo
+          </label>
           <input
             type="email"
             placeholder="Ingrese su correo electronico"

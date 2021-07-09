@@ -36,24 +36,20 @@ function Feature() {
             </summary>
             <ul>
               <li className="description__list">
-                Basta con tener un navegador web desde tu ordenador o Smartphone
+                Basta con tener un navegador web desde tu ordenador o Tablet
                 para que puedas acceder a toda la información en segundos, en
                 cualquier lugar y momento.
               </li>
             </ul>
           </details>
           <details>
-            <summary className="title__list">
-              Ahorro de tiempo y dinero en calculo y busqueda de informacion
-            </summary>
+            <summary className="title__list">Ahorro de tiempo y dinero</summary>
             <ul>
               <li className="description__list">
                 Tras implementar Aly-Finances puedes ahorrar horas de cálculos,
                 búsqueda de información o cierre de cuentas. Además de gastar
                 menos recursos, evitar posibles errores humanos.
-              </li>
-              <li className="description__list">
-                El sistema está diseñado para el manejo contable de forma
+                <br /> El sistema está diseñado para el manejo contable de forma
                 óptima, gracias a que Aly-Finances conecta directamente con
                 otros sistemas que cuenten con una Api y envían el detalle del
                 movimiento de cuentas para su inserción en su Base de datos

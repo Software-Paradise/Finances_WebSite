@@ -1,7 +1,7 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
-import Error from '../assets/Error.svg'
-import Logo from '../assets/logo.png'
+import Error from '../assets/error.svg'
+import Logo from '../assets/logo.webp'
 import { FaHome } from 'react-icons/fa'
 
 function NotFound() {

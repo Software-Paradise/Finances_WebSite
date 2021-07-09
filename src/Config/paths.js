@@ -1,4 +1,3 @@
 const HOME = '/'
-const CONTACTO = '/Contacto'
 
-export { HOME, CONTACTO }
+export { HOME }

@@ -1,42 +1,113 @@
 .container__feature {
   background-color: $BackgroundMain;
-  height: 100vh;
   display: grid;
   display: flex;
   overflow: hidden;
   .content__feature {
     display: flex;
     flex-direction: column;
-    width: 700px;
-    margin: 0 auto;
+    width: 600px;
+    height: 650px;
+    margin: 20px auto;
+    overflow: hidden;
+    border: 1px solid $BackgroundSecondary;
+    box-shadow: 1px 1px 4px;
+    border-radius: 20px;
     .title__feature {
-      font-size: 50px;
-      margin-top: 60px;
-      margin-left: 50px;
-      color: $ColorSecondary;
+      font-size: 40px;
+      text-align: center;
+      color: #fff;
       outline: none;
     }
     .title__list {
       color: $ColorSecondary;
       font-size: 20px;
-      margin: 15px 0;
+      margin: 20px;
+      color: #fff;
       margin-left: 30px;
+      border: 1px solid #c4c4c4;
       border-radius: $BorderRadiusSecondary;
       padding: 10px;
       transition: ease 0.5s;
     }
     .title__list:hover {
-      background-color: $ColorPrimary;
+      background-color: #fff;
       margin-left: 10px;
-      color: $BackgroundBlack;
+      cursor: pointer;
+      color: #000;
     }
     .description__list {
       color: $ColorSecondary;
-      padding: 5px;
-      border-radius: $BorderRadiusPrimary;
+      padding: 10px;
+      text-align: justify;
+      list-style: none;
+      margin: 10px 20px 10px 0;
+      background: #c4c4c4;
+      border-radius: 0 20px 20px 20px;
       font-weight: 300;
       font-size: 18px;
-      margin-left: 30px;
+      color: #000;
+    }
+  }
+}
+@media screen and (max-width: 1024px) {
+  .container__feature {
+    display: flex;
+    flex-direction: column;
+  }
+}
+@media screen and (max-width: 500px) {
+  .container__feature {
+    .content__feature {
+      border: none;
+      box-shadow: none;
+    }
+  }
+}
+@media screen and (max-width: 425px) {
+  .container__feature {
+    .content__feature {
+      width: 400px;
+      height: 800px;
+      .title__feature {
+        font-size: 35px;
+      }
+      .title__list {
+        font-size: 18px;
+        padding: 10px;
+        border-radius: 10px;
+      }
+
+      .description__list {
+        font-size: 16px;
+      }
+    }
+  }
+}
+@media screen and (max-width: 375px) {
+  .container__feature {
+    .content__feature {
+      width: 90%;
+      .title__list {
+        font-size: 18px;
+      }
+
+      .description__list {
+        font-size: 16px;
+      }
+    }
+  }
+}
+@media screen and (max-width: 320px) {
+  .container__feature {
+    .content__feature {
+      .title__list {
+        font-size: 16px;
+      }
+
+      .description__list {
+        font-size: 14px;
+      }
     }
   }
 }

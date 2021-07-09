@@ -4,8 +4,9 @@
   background-color: $BackgroundMain;
   height: 90vh;
   position: relative;
+  z-index: 0;
   .content__info {
-    margin: 100px 0 0 70px;
+    margin: 60px 0 0 70px;
     .title__header {
       .color {
         color: $ColorPrimary;
@@ -18,7 +19,7 @@
       font-size: 60px;
       color: $ColorSecondary;
       margin-bottom: 40px;
-      animation: typing 2s steps(12), blink 0.3s step-end infinite alternate;
+      animation: typing 3s steps(12), blink 0.3s step-end infinite alternate;
       white-space: nowrap;
       overflow: hidden;
       border-right: 3px solid;
@@ -41,11 +42,13 @@
     }
     .content__descripcion {
       color: $ColorSecondary;
+      text-align: justify;
       font-size: 13pt;
     }
     .btn__hero {
       border-radius: $BorderRadiusSecondary;
-      font-weight: 500;
+      font-weight: 700;
+      background: $ColorPrimary;
       font-size: 18px;
       margin-top: 30px;
       text-transform: uppercase;
@@ -53,28 +56,20 @@
       justify-content: center;
       align-items: center;
       width: 390px;
-      background-color: $ColorPrimary;
+      border: 1px solid;
       border: none;
       outline: none;
       padding: 15px 20px;
       cursor: pointer;
-      transition: all 0.25s;
+      transition: all 0.5s;
       position: relative;
       white-space: nowrap;
-
-      &:active {
-        transform: scale(0.95);
-      }
-
-      &:hover::before {
-        content: '';
-        position: absolute;
-        left: 0;
-        right: 0;
-        top: 0;
-        bottom: 0;
-        background-color: rgba($BackgroundBlack, $alpha: 0.2);
-      }
+      border: 1px solid $ColorPrimary;
+    }
+    .btn__hero:hover {
+      background: rgba(0, 0, 0, 0.1);
+      border: 1px solid #fff;
+      color: #fff;
     }
   }
   .img__header {
@@ -82,6 +77,162 @@
     margin-top: 30px;
     img {
       width: 100%;
+    }
+  }
+}
+@media screen and (max-width: 1440px) {
+  .content__hero {
+    width: 100%;
+    height: 100vh;
+    .img__header {
+      width: 900px;
+    }
+    .content__info {
+      margin: 20px 0 0 50px;
+    }
+  }
+}
+@media screen and (max-width: 1300px) {
+  .content__hero {
+    width: 100%;
+
+    .img__header {
+      width: 800px;
+    }
+  }
+}
+@media screen and (max-width: 1200px) {
+  .content__hero {
+    width: 100%;
+
+    .img__header {
+      width: 600px;
+      display: flex;
+      align-items: center;
+      margin-right: 60px;
+    }
+  }
+}
+@media screen and (max-width: 1024px) {
+  .content__hero {
+    width: 100%;
+
+    .img__header {
+      width: 500px;
+      margin-right: 10px;
+    }
+
+    .content__info {
+      .title__header {
+        font-size: 35px;
+      }
+      .typing-effect {
+        font-size: 40px;
+      }
+      .title__secondary {
+        font-size: 22px;
+        margin: 40px 0;
+      }
+      .content__descripcion {
+        font-size: 16px;
+      }
+      .btn__hero {
+        width: 300px;
+      }
+    }
+  }
+}
+@media screen and (max-width: 768px) {
+  .content__hero {
+    display: grid;
+
+    grid-template-columns: 1fr;
+    .img__header {
+      display: none;
+    }
+
+    .content__info {
+      margin: 0 auto;
+
+      .typing-effect {
+        font-size: 45px;
+      }
+      .title__secondary {
+        font-size: 26px;
+        width: 100%;
+      }
+
+      .btn__hero {
+        width: 400px;
+      }
+    }
+  }
+}
+@media screen and (max-width: 500px) {
+  .content__hero {
+    width: 100%;
+
+    .content__info {
+      .btn__hero {
+        width: 300px;
+      }
+    }
+  }
+}
+@media screen and (max-width: 425px) {
+  .content__hero {
+    .content__info {
+      .title__secondary {
+        font-size: 26px;
+        width: 100%;
+      }
+
+      .btn__hero {
+        width: 250px;
+        margin: 0 auto;
+      }
+    }
+  }
+}
+@media screen and (max-width: 375px) {
+  .content__hero {
+    .content__info {
+      .typing-effect {
+        font-size: 35px;
+        margin-left: 30px;
+      }
+      .title__secondary {
+        font-size: 22px;
+        margin-left: 30px;
+        width: 300px;
+      }
+      .content__descripcion {
+        font-size: 14px;
+        width: 90%;
+        margin-left: 30px;
+      }
+      .btn__hero {
+        width: 250px;
+        margin: 50px auto;
+        padding: 12px;
+      }
+    }
+  }
+}
+@media screen and (max-width: 320px) {
+  .content__hero {
+    .content__info {
+      width: 90%;
+      .typing-effect {
+        width: 90%;
+      }
+      .title__secondary {
+        width: 80%;
+      }
+      .content__descripcion {
+        width: 80%;
+        text-align: justify;
+      }
     }
   }
 }

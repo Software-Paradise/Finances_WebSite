@@ -1,7 +1,7 @@
 import React from 'react'
 import { MdClose as CloseIcon } from 'react-icons/md'
 import Modal from './Modal.component'
-import Logo from '../assets/logo.png'
+import Logo from '../assets/logo.webp'
 
 function ModalFinances({ closeModal }) {
   return (
